@@ -28,3 +28,10 @@ Sample Rates
 | 0x80 | 0xBB | 0x00 | 48000 |
 | 0x88 | 0x58 | 0x01 | 88200 |
 | 0x00 | 0x77 | 0x01 | 96000 |
+
+Endpoints
+
+| Endpoint | Name |
+| 0x83 (IN) | MIDI/UART IN |
+| 0x05 (OUT) | PCM/UART OUT |
+| 0x86 (IN) | PCM IN |
