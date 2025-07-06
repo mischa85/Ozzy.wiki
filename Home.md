@@ -32,6 +32,7 @@ Sample Rates
 Endpoints
 
 | Endpoint | Name |
+| - | - |
 | 0x83 (IN) | MIDI/UART IN |
 | 0x05 (OUT) | PCM/UART OUT |
 | 0x86 (IN) | PCM IN |
