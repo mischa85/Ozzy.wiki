@@ -1,6 +1,5 @@
 USB ID's
 
-
 | VID | PID | Name |
 | - | - | - |
 | 0x0562 | 0x03EB | Dynacord CMS 600-3 |
@@ -9,3 +8,15 @@ USB ID's
 | 0x0A4A | 0xFFDD | Allen&Heath Xone:DX |
 | 0x0A4A | 0xFF4D | Allen&Heath Xone:4D |
 | 0x0A4A | 0xFF01 | Allen&Heath Xone:2D |
+
+URB Control
+
+| bmRequestType | bRequest | wValue | wIndex | wLength | Name |
+| - | - | - | - | - | - |
+| 0xC0 (IN) | 0x56 | 0x0000 | 0x0000 | 8 | Get Firmware Version |
+| 0xC0 (IN) | 0x49 | 0x0000 | 0x0000 | 1 | Samplerate set status (?) |
+| 0xA2 (IN) | 0x81 | 0x0100 | 0x0000 | 3 | Get samplerate from device |
+| 0x22 (OUT) | 0x01 | 0x0100 | 0x0086 | 3 | Set samplerate on device |
+| 0x22 (OUT) | 0x01 | 0x0100 | 0x0005 | 3 | Set samplerate on device |
+| 0x40 (OUT) | 0x49 | 0x0032 | 0x0000 | 0 | Reset pipes (?) |
+
